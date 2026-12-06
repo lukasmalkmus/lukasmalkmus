@@ -12,7 +12,7 @@ It's me, Lukas. Software developer by day and night.
 
 #### 🔭 Latest releases I've contributed to
 
-- [axiomhq/cli](https://github.com/axiomhq/cli) ([v0.24.0](https://github.com/axiomhq/cli/releases/tag/v0.24.0), 2 days ago) - The power of Axiom on the command line.
+- [axiomhq/cli](https://github.com/axiomhq/cli) ([v0.24.0](https://github.com/axiomhq/cli/releases/tag/v0.24.0), 3 days ago) - The power of Axiom on the command line.
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) ([v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0), 1 week ago) - Browser automation CLI for AI agents
 - [lukasmalkmus/tankerkoenig_exporter](https://github.com/lukasmalkmus/tankerkoenig_exporter) ([v0.14.0](https://github.com/lukasmalkmus/tankerkoenig_exporter/releases/tag/v0.14.0), 1 week ago) - A prometheus exporter for the Tankerkoenig API (gas prices).
 - [axiomhq/axiom-go](https://github.com/axiomhq/axiom-go) ([v0.41.0](https://github.com/axiomhq/axiom-go/releases/tag/v0.41.0), 2 weeks ago) - Official Go bindings for the Axiom API
