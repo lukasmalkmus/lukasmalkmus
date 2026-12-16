@@ -12,8 +12,8 @@ It's me, Lukas. Software developer by day and night.
 
 #### 🔭 Latest releases I've contributed to
 
-- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) ([v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1), today) - Browser automation CLI for AI agents
-- [axiomhq/axiom-go](https://github.com/axiomhq/axiom-go) ([v0.42.0](https://github.com/axiomhq/axiom-go/releases/tag/v0.42.0), 5 days ago) - Official Go bindings for the Axiom API
+- [axiomhq/axiom-go](https://github.com/axiomhq/axiom-go) ([v0.43.0](https://github.com/axiomhq/axiom-go/releases/tag/v0.43.0), 1 day ago) - Official Go bindings for the Axiom API
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) ([v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1), 1 day ago) - Browser automation CLI for AI agents
 - [axiomhq/skills](https://github.com/axiomhq/skills) ([v1.4.0](https://github.com/axiomhq/skills/releases/tag/v1.4.0), 1 week ago) - Use Axiom in your coding agent to search logs, query metrics, and follow traces. Dig into production errors and slow requests, build dashboards, and set up alerts. Includes the Axiom MCP connection and skills for incident response, monitoring, and translating Splunk queries.
 - [axiomhq/cli](https://github.com/axiomhq/cli) ([v0.24.0](https://github.com/axiomhq/cli/releases/tag/v0.24.0), 1 week ago) - The power of Axiom on the command line.
 - [lukasmalkmus/tankerkoenig_exporter](https://github.com/lukasmalkmus/tankerkoenig_exporter) ([v0.14.0](https://github.com/lukasmalkmus/tankerkoenig_exporter/releases/tag/v0.14.0), 3 weeks ago) - A prometheus exporter for the Tankerkoenig API (gas prices).
