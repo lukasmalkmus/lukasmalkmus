@@ -12,7 +12,7 @@ It's me, Lukas. Software developer by day and night.
 
 #### 🔭 Latest releases I've contributed to
 
-- [axiomhq/skills](https://github.com/axiomhq/skills) ([v1.5.0](https://github.com/axiomhq/skills/releases/tag/v1.5.0), today) - Use Axiom in your coding agent to search logs, query metrics, and follow traces. Dig into production errors and slow requests, build dashboards, and set up alerts. Includes the Axiom MCP connection and skills for incident response, monitoring, and translating Splunk queries.
+- [axiomhq/skills](https://github.com/axiomhq/skills) ([v1.5.1](https://github.com/axiomhq/skills/releases/tag/v1.5.1), today) - Use Axiom in your coding agent to search logs, query metrics, and follow traces. Dig into production errors and slow requests, build dashboards, and set up alerts. Includes the Axiom MCP connection and skills for incident response, monitoring, and translating Splunk queries.
 - [axiomhq/axiom-go](https://github.com/axiomhq/axiom-go) ([v0.43.0](https://github.com/axiomhq/axiom-go/releases/tag/v0.43.0), 2 days ago) - Official Go bindings for the Axiom API
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) ([v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1), 2 days ago) - Browser automation CLI for AI agents
 - [axiomhq/cli](https://github.com/axiomhq/cli) ([v0.24.0](https://github.com/axiomhq/cli/releases/tag/v0.24.0), 2 weeks ago) - The power of Axiom on the command line.
